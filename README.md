@@ -1,3 +1,7 @@
+# Hi, this is EntropyRoot
+
+Systems programmer, network engineer, backend developer.
+
 ## Contributions
 
 <table>
